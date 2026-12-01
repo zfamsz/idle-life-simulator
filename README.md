@@ -4,7 +4,4 @@ Game simulasi kehidupan berbasis web — mulai dari gelandangan sampai jadi Sult
 
 ## 💖 Donasi
 
-Dukung pembuat game ini:
-
-- [Teer](https://teer.id/zfamsz)
-- [Saweria](https://saweria.co/zfamsz)
+Dukung pembuat game ini: [Trakteer](https://trakteer.id/zfamsz)/[Saweria](https://saweria.co/zfamsz)
